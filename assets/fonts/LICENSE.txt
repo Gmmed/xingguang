@@ -1,0 +1,14 @@
+字体授权说明（assets/fonts）
+================================
+
+allura-latin.woff2
+  Allura · Regular · v23 · latin subset
+  作者：Rob Leuschke (TypeSETit)
+  来源：https://fonts.google.com/specimen/Allura
+  许可：SIL Open Font License 1.1（OFL）—— 可随本项目分发、可商用、可修改
+  用途：左下角标题 "Merry / Christmas" 两行手写体
+
+woff2 子集只含拉丁基本字符（U+0000-00FF），约 26KB，页面离线可用，
+不依赖 fonts.googleapis.com。
+
+OFL 全文：https://openfontlicense.org/open-font-license-official-text/
